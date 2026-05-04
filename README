@@ -1,0 +1,7 @@
+# Starting the labelling tool
+
+Use the JRDB_labelling_tool.py script for labelling. To label the folders change the sequence name (sequence_name = "bsvl-meeting-gates-2-2019-04-08_0") to the folder you want to label. Each pack contains 2-4 folders, depending on the size of the folder. After changing the sequence name, start the JRDB_labelling_tool.py script with the "play button" in VSC. Labels are automatically saved to a json file after clicking "next box".
+
+## Labelling
+
+The current bounding box is marked with red color. Choose up to 10 descriptions from drop down menus. You can reuse previous label combinations from the drop down menu at the bottom of the page. Click "apply combination" and then "next box". Then you move to the next object in the frame.

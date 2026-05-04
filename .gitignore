@@ -1,0 +1,22 @@
+# Local OS/editor files
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# JRDB data files and image folders
+*.json
+*/*.jpg
+*/*.jpeg
+*/*.png
+
+# Labeling outputs and backups
+bbox_labels/
+*.bak
+*.bak_*
+
+# Local environments
+.env
+.venv
+env/
+venv/
+
